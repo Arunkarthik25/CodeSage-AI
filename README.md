@@ -31,6 +31,7 @@ CodeSage-AI/
 ├── scanner.py
 ├── ai_explainer.py
 ├── sample.py
+├── LICENSE
 ├── README.md
 └── .gitignore
 
@@ -50,7 +51,7 @@ git clone https://github.com/Arunkarthik25/CodeSage-AI.git
 
 cd CodeSage-AI
 
-3. Create a virtual environment (optional but recommended)
+3. Create a virtual environment
 
 python -m venv .venv
 
@@ -58,9 +59,9 @@ python -m venv .venv
 
 .venv\Scripts\activate
 
-5. Install the Ollama model
+5. Install Ollama
 
-Install Ollama from:
+Download Ollama from:
 
 https://ollama.com/
 
@@ -122,5 +123,19 @@ It combines rule-based security checks with local AI explanations to help develo
 👨‍💻 Author
 
 ARUN KARTHIK.K
+
+GitHub: https://github.com/Arunkarthik25
+
+Project Repository: https://github.com/Arunkarthik25/CodeSage-AI
+
+📄 License
+
+This project is licensed under the MIT License.
+
+Copyright © 2027 Arunkarthik.
+
+See the "LICENSE" (LICENSE) file for the complete licence terms.
+
+---
 
 CodeSage-AI – Understand Your Code. Detect Risks. Improve Security.
