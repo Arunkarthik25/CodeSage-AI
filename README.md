@@ -31,6 +31,8 @@ CodeSage-AI/
 ├── scanner.py
 ├── ai_explainer.py
 ├── sample.py
+├── screenshots/
+│   └── codesage-output.png
 ├── LICENSE
 ├── README.md
 └── .gitignore
@@ -83,6 +85,12 @@ sample.py
 
 CodeSage-AI will scan the file and display the security report, code analysis, and AI explanations.
 
+📸 Project Output
+
+Here is a screenshot of CodeSage-AI running its security analysis:
+
+"CodeSage-AI Output" (screenshots/codesage-output.png)
+
 📊 Example Analysis
 
 The program displays:
@@ -134,7 +142,7 @@ This project is licensed under the MIT License.
 
 Copyright © 2027 Arunkarthik.
 
-See the "LICENSE" (LICENSE) file for the complete licence terms.
+See the "LICENSE" file for the complete licence terms.
 
 ---
 
